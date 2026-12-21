@@ -1,0 +1,94 @@
+{
+ "note": "Blueprints page data. 'prompts': result + the prompt that made it ('asset' = library manifest id, or 'image' = any image path). 'skills': downloadable Claude skills (zip in skills/).",
+ "prompts": [
+  {
+   "asset": "old-hollywood/clapperboard",
+   "title": "Clapperboard",
+   "model": "Nano Banana Pro",
+   "ratio": "1:1",
+   "kind": "sticker",
+   "prompt": "weathered 1940s wooden film clapperboard, slightly open, chalk lines, brass rivets, three-quarter view, photographic, isolated on a flat solid bright green background, no shadows"
+  },
+  {
+   "asset": "old-hollywood/velvet-curtain",
+   "title": "Velvet curtain wipe",
+   "model": "Nano Banana Pro",
+   "ratio": "9:16",
+   "kind": "wipe",
+   "prompt": "heavy red velvet theatre curtain panel, deep folds, gold tassel trim at the bottom, filling the full height of the frame, front view, photographic, isolated on a flat solid bright green background, no shadows"
+  },
+  {
+   "asset": "sky/seaplane",
+   "title": "Vintage seaplane",
+   "model": "Higgsfield Soul",
+   "ratio": "16:9",
+   "kind": "sticker",
+   "prompt": "vintage 1930s silver seaplane with red stripes, in flight, side view, photographic, isolated on a flat solid bright green background, no shadows"
+  },
+  {
+   "asset": "mediterranean/bougainvillea-wall",
+   "title": "Bougainvillea wipe",
+   "model": "Nano Banana Pro",
+   "ratio": "9:16",
+   "kind": "wipe",
+   "prompt": "dense magenta bougainvillea climbing a tall strip of whitewashed wall, filling the full height of the frame, front view, photographic, isolated on a flat solid bright green background, no shadows"
+  },
+  {
+   "asset": "mediterranean/vintage-scooter",
+   "title": "Vintage scooter",
+   "model": "Nano Banana Pro",
+   "ratio": "4:3",
+   "kind": "sticker",
+   "prompt": "1960s pastel mint Italian-style scooter with no logos or badges, side view, photographic, isolated on a flat solid bright green background, no shadows"
+  },
+  {
+   "asset": "sky/cloud-01",
+   "title": "Cloud sheet",
+   "model": "Nano Banana Pro",
+   "ratio": "16:9",
+   "kind": "sticker",
+   "prompt": "three separate soft white cumulus clouds spaced apart, photographic, isolated on a flat solid bright green background, no shadows"
+  }
+ ],
+ "skills": [
+  {
+   "slug": "collage-maker",
+   "name": "Collage maker",
+   "tagline": "Tell it the story. Get the collage, and the layers.",
+   "does": [
+    "Picks stickers from the free niko_builds library that fit your story",
+    "Three layouts: scatter, frame or stack, with paper shadows and tilt",
+    "Optional title, your own photo as the background, or your own cut-outs",
+    "Exports the frame plus one layer per sticker, ready to animate in Premiere, AE or CapCut"
+   ],
+   "files": [
+    "SKILL.md",
+    "scripts/collage.py"
+   ],
+   "zip": "https://github.com/nackythearchi-collab/Collagemaker/raw/main/collage-maker.zip",
+   "preview": "https://github.com/nackythearchi-collab/Collagemaker#readme",
+   "image": "skills/collage-maker-preview.webp",
+   "version": "1.0",
+   "added": "2026-12-21"
+  },
+  {
+   "slug": "green-screen-sticker",
+   "name": "Green-screen sticker",
+   "tagline": "Any subject → collage sticker.",
+   "does": [
+    "Writes clean green-screen prompts for any subject, wipe or sheet",
+    "Keys out the green, or takes a transparent PNG",
+    "Adds a white paper border, and skips it if one's already there",
+    "Hands back sticker.png and clean.png"
+   ],
+   "files": [
+    "SKILL.md",
+    "scripts/sticker.py"
+   ],
+   "zip": "skills/green-screen-sticker.zip",
+   "preview": "skills/green-screen-sticker.md",
+   "version": "1.0",
+   "added": "2026-12-21"
+  }
+ ]
+}

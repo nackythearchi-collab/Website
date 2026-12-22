@@ -385,3 +385,20 @@ section.tight{padding-top:clamp(30px,4vw,60px)}
 @media(pointer:fine){.cur{display:block}}
 @media(prefers-reduced-motion:reduce){.track,.ast{animation:none}html{scroll-behavior:auto}.fr svg,.fr video,.row,.row p{transition:none}}
 .rc .tx{margin-top:auto;position:relative;z-index:1}
+
+/* no hairline separators: they fight the background grid. Space separates instead. */
+.scrollcue,.rec,.band,.idx,.row,.ph,.p,.p+.p,details,details:last-of-type,.endl,.qend,
+.chk,.chk li,.submit li,.inst>div,.sk li,.lfoot,.cap{border:0!important}
+.rec,.band{background:rgba(5,5,5,.55)}
+.row{padding-block:14px}
+.idx{margin-top:44px}
+.bar{display:none}
+.p{padding-top:0}
+.ph{gap:clamp(24px,3vw,56px)}.p,.p+.p{padding-inline:0}
+.p .no{right:0}
+summary{min-height:64px}
+details{margin-bottom:6px}
+/* FAQ: heading above the questions so the big type never overlaps them */
+.faq{grid-template-columns:minmax(0,1fr)!important;gap:40px}
+.faq>div:first-child h2{max-width:16ch}
+.qend{margin-top:20px}

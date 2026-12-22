@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>niko_builds site</title>
-<meta name="claude:search" content="Home page of the niko_builds website for an AI filmmaker and creator. Near-black live grid background that sparks under the cursor, wide extended uppercase headlines with thin italic serif accents, mono labels, corner brackets, a sideways archive of black-and-white film cards, links to a collage library and a prompt lab, disciplines, process, questions and contact. Like a cinematic creative studio portfolio.">
+<meta name="claude:search" content="Home page of the niko_builds website for an AI filmmaker and creator. Near-black live grid background that sparks under the cursor, wide extended uppercase headlines with thin italic serif accents, mono labels, corner brackets, a sideways archive of black-and-white film cards, links to a collage library and Claude skills, disciplines, process, questions and contact. Like a cinematic creative studio portfolio.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400..500&family=Martian+Mono:wdth,wght@75..112,300..500&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
@@ -95,7 +95,7 @@
   </a>
   <a class="rc" href="blueprints.html">
    <pre aria-hidden="true"><em>vintage 1950s film projector</em>, side view, photographic, isolated on a flat solid bright green background, no shadows</pre>
-   <div class="tx"><p class="M">Blueprints // prompts + Claude skills</p><h3 class="X">Blue<span class="S">prints.</span></h3><p>Free prompts shown next to their results, and Claude skills you can download.</p></div>
+   <div class="tx"><p class="M">Blueprints // Claude skills</p><h3 class="X">Blue<span class="S">prints.</span></h3><p>Free Claude skills you can download, starting with the collage maker.</p></div>
    <div class="go M"><span>Open blueprints</span><b>→</b></div>
   </a>
  </div>
@@ -186,7 +186,7 @@ $("idx").innerHTML=caps.map(([h,p],i)=>`<div class="row"><span class="M">${Strin
 const ph=[["Sketch & intent","Every film starts on paper: frame, light, movement. If it fails as a sketch, it fails as a film.","33%"],["Generate & direct","Images and motion built shot by shot in Higgsfield and Kling, with the drawing as the brief.","66%"],["Cut · grade · sound","A pile of clips becomes a film people finish — graded, scored and packaged for the feed.","100%"]];
 $("ph").innerHTML=ph.map(([h,p,w],i)=>`<div class="p"><span class="M">Phase 0${i+1}</span><span class="no M">0${i+1}/03</span><h3 class="X">${h}</h3><p>${p}</p><div class="bar" style="--w:${w}"></div></div>`).join("");
 
-const qs=[["Who is this for?","Filmmakers, designers, editors and anyone curious about making real work with AI. No film school or 3D background needed."],["Which tools do you use?","Higgsfield and Kling for image and motion, Claude for writing and automation, n8n for pipelines, and a classic editor for the cut."],["Are the tools free?","Yes. The sticker library, prompts and Claude skills are all free. Grab them here, or comment the keyword under a post."],["Is everything made with AI?","Where it wins, yes. The drawing, direction and edit stay human — AI is the camera, not the director."],["Can I hire you?","Yes. Client films and visuals for developers and brands run through arcloud studio."]];
+const qs=[["Who is this for?","Filmmakers, designers, editors and anyone curious about making real work with AI. No film school or 3D background needed."],["Which tools do you use?","Higgsfield and Kling for image and motion, Claude for writing and automation, n8n for pipelines, and a classic editor for the cut."],["Are the tools free?","Yes. The sticker library and the Claude skills are all free. Grab them here, or comment the keyword under a post."],["Is everything made with AI?","Where it wins, yes. The drawing, direction and edit stay human — AI is the camera, not the director."],["Can I hire you?","Yes. Client films and visuals for developers and brands run through arcloud studio."]];
 $("qs").innerHTML=qs.map(([q,a],i)=>`<details><summary><span class="M">${String(i+1).padStart(2,"0")}</span><span>${q}</span></summary><p>${a}</p></details>`).join("");
 
 

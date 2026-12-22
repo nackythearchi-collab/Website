@@ -48,10 +48,29 @@
 
 <section id="work" style="padding-bottom:clamp(60px,8vw,120px)">
  <div class="w head">
-  <div><p class="M">[ 01 // Film.archive ]</p><h2 class="X">Selected <span class="S">work.</span></h2></div>
+  <div><p class="M">[ 01 // Film.archive ]</p><h2 class="X">Films &amp; <span class="S">experiments.</span></h2></div>
   <p class="M" id="cnt"></p>
  </div>
- <div class="rail" id="rail" tabindex="0" aria-label="Selected work"></div>
+
+ <!-- Featured film. Set data-release to the premiere (local time, e.g. 2027-01-15T20:00) to start the countdown.
+      Drop the opening-scene still at films/warm-regards.jpg to replace the built title frame. -->
+ <div class="w">
+ <a class="feat" id="feat" href="#" data-release="" data-still="films/warm-regards.jpg" aria-label="Warm Regards, a niko_builds film, coming soon">
+  <div class="fstage">
+   <div class="city" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <div class="rain" aria-hidden="true"></div>
+   <div class="ttl"><span class="tw">WARM REGARDS<b class="us">_</b></span><span class="by">A NIKO_BUILDS FILM</span><span class="ts">[21:41:07]</span></div>
+   <span class="soon M">Coming soon</span>
+  </div>
+  <div class="fbar">
+   <div><p class="M">Featured // niko_builds film</p><h3 class="X">Warm <span class="S">Regards.</span></h3><p class="lg">Two colleagues want a drink. Their AI assistant has other plans. A 45-second film about what AI is doing to how we talk.</p></div>
+   <div class="cd" id="cd" aria-live="off"><div><b id="cd-d">--</b><span class="M">days</span></div><div><b id="cd-h">--</b><span class="M">hrs</span></div><div><b id="cd-m">--</b><span class="M">min</span></div><div><b id="cd-s">--</b><span class="M">sec</span></div></div>
+  </div>
+ </a>
+ </div>
+
+ <p class="w M" style="margin-top:clamp(40px,5vw,70px)">Reels &amp; experiments</p>
+ <div class="rail" id="rail" tabindex="0" aria-label="Reels and experiments" style="padding-top:22px"></div>
  <div class="w rnav"><a class="M" href="#">View full archive →</a><div class="arrows"><button id="pv" aria-label="Previous">←</button><button id="nx" aria-label="Next">→</button></div></div>
 </section>
 
@@ -150,14 +169,13 @@ $("band").innerHTML=dup(["Idea","<span class='S'>to</span> Film","Directed by ha
 /* B&W placeholder frames — swap with mp4 previews via data-src */
 const g=(bg,ink,body)=>`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" fill="${bg}"/><g fill="none" stroke="${ink}" stroke-width="2.2">${body}</g></svg>`;
 const films=[
- ["Kailasa Temple","Places · film","kailasa",g("#dcdbd7","#151515",'<path d="M40 420V300H360V420M70 300V250H330V300M100 250V215H300V250M140 215L200 90L260 215M165 215L200 140L235 215M80 420V330M120 420V330M280 420V330M320 420V330M180 420V365Q200 340 220 365V420"/>'),0],
- ["Sagrada Família","Story · film","sagrada",g("#111","#cfcecb",'<path d="M70 470V200L95 70L120 200V470M150 470V160L180 30L210 160V470M240 470V180L265 60L290 180V470M320 470V210L340 110L360 210V470M70 300H360M70 380H360"/>'),1],
- ["Warm Regards","Nickability film · satire","warm-regards",g("#e6e5e1","#111",'<rect x="80" y="150" width="240" height="160"/><path d="M80 150L200 240L320 150"/><path d="M120 360H280M150 385H250" stroke-width="1.4"/>'),0],
- ["The Peak","Exploration · ep. 01","peak",g("#0d0d0d","#d9d8d4",'<path d="M-10 470L130 230L190 300L280 120L420 470"/><path d="M280 120V60" stroke-dasharray="5 6"/><circle cx="280" cy="120" r="7" fill="#ff5a1f" stroke="none"/>'),1,"wide"],
- ["Casa Lenta","AI story · film","casa-lenta",g("#cfcecb","#151515",'<path d="M20 360H380M60 360V270H220V360M220 360V220H340V360M90 270V230H190V270"/><path d="M0 400Q200 380 400 400M0 430Q200 412 400 430" stroke-width="1.2"/>'),0]
+ ["Kailasa Temple","AI reel","kailasa",g("#dcdbd7","#151515",'<path d="M40 420V300H360V420M70 300V250H330V300M100 250V215H300V250M140 215L200 90L260 215M165 215L200 140L235 215M80 420V330M120 420V330M280 420V330M320 420V330M180 420V365Q200 340 220 365V420"/>'),0],
+ ["Sagrada Família","AI reel","sagrada",g("#111","#cfcecb",'<path d="M70 470V200L95 70L120 200V470M150 470V160L180 30L210 160V470M240 470V180L265 60L290 180V470M320 470V210L340 110L360 210V470M70 300H360M70 380H360"/>'),1],
+ ["The Peak","Exploration series · ep. 01","peak",g("#0d0d0d","#d9d8d4",'<path d="M-10 470L130 230L190 300L280 120L420 470"/><path d="M280 120V60" stroke-dasharray="5 6"/><circle cx="280" cy="120" r="7" fill="#ff5a1f" stroke="none"/>'),1,"wide"],
+ ["Collage library","Built · free stickers","library",g("#e6e5e1","#111",'<rect x="70" y="90" width="150" height="190" transform="rotate(-6 145 185)"/><rect x="180" y="200" width="160" height="200" transform="rotate(5 260 300)"/><circle cx="130" cy="380" r="45"/>'),0,"","https://nackythearchi-collab.github.io/Library/"]
 ];
-$("cnt").textContent=String(films.length).padStart(2,"0")+" files // films · experiments";
-$("rail").innerHTML=films.map(([n,c,s,svg,dk,wide],i)=>`<a class="it ${wide||""}" href="#">
+$("cnt").textContent="01 film // "+String(films.length).padStart(2,"0")+" experiments";
+$("rail").innerHTML=films.map(([n,c,s,svg,dk,wide,href],i)=>`<a class="it ${wide||""}" href="${href||"#"}">
  <div class="fr ${dk?"dk":""}">${svg}<video muted loop playsinline preload="none" hidden data-src="previews/${s}.mp4"></video><span class="n M">${String(i+1).padStart(2,"0")}</span></div>
  <div class="cap"><h3 class="X">${n}</h3><span class="M">${c}</span></div></a>`).join("");
 
@@ -169,7 +187,18 @@ $("nx").onclick=()=>rail.scrollBy({left:step(),behavior:"smooth"});
 $("pv").onclick=()=>rail.scrollBy({left:-step(),behavior:"smooth"});
 rail.addEventListener("keydown",e=>{if(e.key==="ArrowRight")$("nx").click();if(e.key==="ArrowLeft")$("pv").click()});
 
-const caps=[["Creative direction","Story, look and shot list decided before the first generation."],["AI film","Image-to-motion pipelines directed frame by frame."],["Worldbuilding","Places, light and atmosphere that feel real on screen."],["Mixed-media animation","Drawing on footage, paper cut-outs, moving linework."],["Video editing","Pacing built for retention, cut for the platform."],["Colour grading","A warm, muted, film-like finish."],["Sound design","Voice, score and the small sounds that sell a shot."],["Automation","n8n and Claude systems that remove the busywork."]];
+/* featured film: still image + countdown */
+{
+ const f=$("feat"),st=f.dataset.still;
+ if(st){const im=new Image();im.onload=()=>{f.querySelector(".fstage").style.backgroundImage=`url("${st}")`;f.classList.add("has-still")};im.src=st}
+ const rel=f.dataset.release?new Date(f.dataset.release):null,pad=n=>String(n).padStart(2,"0");
+ if(!rel||isNaN(rel)){$("cd").innerHTML='<p class="M" style="text-align:right">Premiere date<br><b style="font:800 clamp(22px,2.4vw,34px) Archivo,sans-serif;font-stretch:125%;color:var(--ink);letter-spacing:-.02em">SOON</b></p>'}
+ else{const tick=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;const H=Math.floor(d/36e5);d%=36e5;const M=Math.floor(d/6e4),S=Math.floor(d%6e4/1e3);
+  $("cd-d").textContent=pad(D);$("cd-h").textContent=pad(H);$("cd-m").textContent=pad(M);$("cd-s").textContent=pad(S);
+  if(rel-Date.now()<=0){f.querySelector(".soon").textContent="Out now";clearInterval(t)}};const t=setInterval(tick,1000);tick()}
+}
+
+const caps=[["Creative direction","Story, look and shot list decided before the first generation."],["niko_builds film","Short films directed frame by frame, made mostly with AI."],["Worldbuilding","Places, light and atmosphere that feel real on screen."],["Mixed-media animation","Drawing on footage, paper cut-outs, moving linework."],["Video editing","Pacing built for retention, cut for the platform."],["Colour grading","A warm, muted, film-like finish."],["Sound design","Voice, score and the small sounds that sell a shot."],["Automation","n8n and Claude systems that remove the busywork."]];
 $("idx").innerHTML=caps.map(([h,p],i)=>`<div class="row"><span class="M">${String(i+1).padStart(2,"0")}</span><h3 class="X">${h}</h3><p>${p}</p></div>`).join("");
 
 const ph=[["Sketch & intent","Every film starts on paper: frame, light, movement. If it fails as a sketch, it fails as a film.","33%"],["Generate & direct","Images and motion built shot by shot in Higgsfield and Kling, with the drawing as the brief.","66%"],["Cut · grade · sound","A pile of clips becomes a film people finish — graded, scored and packaged for the feed.","100%"]];

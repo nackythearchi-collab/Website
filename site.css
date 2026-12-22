@@ -350,6 +350,8 @@ section.tight{padding-top:clamp(30px,4vw,60px)}
 .feat{display:block;margin-top:clamp(36px,5vw,64px);border:1px solid #242423;background:#0a0a0a;transition:border-color .3s}
 .feat:hover{border-color:var(--ink)}
 .fstage{position:relative;aspect-ratio:21/9;overflow:hidden;background:#07080b center/cover no-repeat}
+.feat.has-still .fstage{aspect-ratio:16/9;background-position:center}
+.feat.has-still .fstage::after{background:linear-gradient(180deg,transparent 60%,rgba(0,0,0,.45))}
 .feat.has-still .city,.feat.has-still .rain,.feat.has-still .ttl{display:none}
 .city{position:absolute;inset:0;background:radial-gradient(120% 70% at 60% 120%,#3a2414 0%,#140d09 45%,#06070a 80%)}
 .city i{position:absolute;bottom:0;background:#0b0c10;box-shadow:inset 0 0 0 1px #111;background-image:radial-gradient(#ffb36b 1px,transparent 1.6px);background-size:14px 18px;background-position:4px 6px;opacity:.9}

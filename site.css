@@ -96,11 +96,11 @@ nav ul a{color:var(--ink);font-weight:700}nav ul a:hover{color:var(--ac)}
 
 /* index */
 .idx{margin-top:64px;border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,.9fr);gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);transition:padding .35s}
-.row h3{font-size:clamp(24px,3.4vw,52px);margin:0;transition:color .3s}
-.row p{color:var(--mid);font-size:15px;opacity:0;transform:translateX(-10px);transition:.35s}
-.row:hover{padding-left:18px}.row:hover h3{color:var(--ac)}.row:hover p{opacity:1;transform:none}
-@media(hover:none),(max-width:760px){.row{grid-template-columns:44px minmax(0,1fr)}.row p{opacity:1;transform:none;grid-column:2}}
+.row{display:grid;grid-template-columns:70px max-content minmax(0,1fr);gap:28px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:clamp(22px,3vw,46px);margin:0;white-space:nowrap;transition:color .3s,transform .35s}
+.row p{color:var(--mid);font-size:15px;opacity:0;transform:translateX(-10px);transition:.35s;justify-self:end;text-align:right;max-width:30em}
+.row:hover h3{color:var(--ac);transform:translateX(14px)}.row:hover p{opacity:1;transform:none}
+@media(hover:none),(max-width:900px){.row{grid-template-columns:44px minmax(0,1fr)}.row h3{white-space:normal}.row p{opacity:1;transform:none;grid-column:2;justify-self:start;text-align:left}}
 .endl{display:flex;justify-content:space-between;margin-top:24px}
 
 /* systems */
@@ -127,7 +127,8 @@ nav ul a{color:var(--ink);font-weight:700}nav ul a:hover{color:var(--ac)}
 .op .txt p+p{margin-top:18px}.op .txt b{color:var(--ink);font-weight:500}
 .op .cta{margin-top:40px}
 .pt{position:relative;aspect-ratio:3/4;background:#141413;overflow:hidden;border:1px solid #242423}
-.pt svg,.pt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.pt svg,.pt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:grayscale(1) contrast(1.05);transition:filter .6s}
+.pt:hover img{filter:none}
 .pt::after{content:"";position:absolute;inset:0;background:var(--grain);opacity:1}
 .pt .M{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;display:flex;justify-content:space-between;font-size:10px;color:#bdbcb8}
 @media(max-width:860px){.op{grid-template-columns:minmax(0,1fr)}.pt{max-width:420px}}

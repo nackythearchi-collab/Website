@@ -150,7 +150,7 @@
 <section class="fin" id="contact"><div class="w">
  <p class="M">Draw first // render later</p>
  <h2 class="X">Ideas outlive the <span class="S">model.</span></h2>
- <div class="cta"><a class="btn f" href="https://nackythearchi-collab.github.io/Library/">Get the free tools →</a><a class="btn" href="#">Join the Academy →</a></div>
+ <div class="cta"><a class="btn f" href="https://nackythearchi-collab.github.io/Library/">Free sticker library →</a><a class="btn" href="blueprints.html">Blueprints →</a></div>
  <p class="M" style="margin-top:34px">arcloud.studio@gmail.com</p>
 </div></section>
 
@@ -182,7 +182,7 @@ $("idx").innerHTML=caps.map(([h,p],i)=>`<div class="row"><span class="M">${Strin
 const ph=[["Sketch & intent","Every film starts on paper: frame, light, movement. If it fails as a sketch, it fails as a film.","33%"],["Generate & direct","Images and motion built shot by shot in Higgsfield and Kling, with the drawing as the brief.","66%"],["Cut · grade · sound","A pile of clips becomes a film people finish — graded, scored and packaged for the feed.","100%"]];
 $("ph").innerHTML=ph.map(([h,p,w],i)=>`<div class="p"><span class="M">Phase 0${i+1}</span><span class="no M">0${i+1}/03</span><h3 class="X">${h}</h3><p>${p}</p><div class="bar" style="--w:${w}"></div></div>`).join("");
 
-const qs=[["Who is this for?","Filmmakers, designers, editors and anyone curious about making real work with AI. No film school or 3D background needed."],["Which tools do you use?","Higgsfield and Kling for image and motion, Claude for writing and automation, n8n for pipelines, and a classic editor for the cut."],["Are the tools free?","Most are — comment the keyword under a post or grab them here. The full pipeline lives in arcloud Academy."],["Is everything made with AI?","Where it wins, yes. The drawing, direction and edit stay human — AI is the camera, not the director."],["Can I hire you?","Yes. Client films and visuals for developers and brands run through arcloud studio."]];
+const qs=[["Who is this for?","Filmmakers, designers, editors and anyone curious about making real work with AI. No film school or 3D background needed."],["Which tools do you use?","Higgsfield and Kling for image and motion, Claude for writing and automation, n8n for pipelines, and a classic editor for the cut."],["Are the tools free?","Yes. The sticker library, prompts and Claude skills are all free. Grab them here, or comment the keyword under a post."],["Is everything made with AI?","Where it wins, yes. The drawing, direction and edit stay human — AI is the camera, not the director."],["Can I hire you?","Yes. Client films and visuals for developers and brands run through arcloud studio."]];
 $("qs").innerHTML=qs.map(([q,a],i)=>`<details><summary><span class="M">${String(i+1).padStart(2,"0")}</span><span>${q}</span></summary><p>${a}</p></details>`).join("");
 
 

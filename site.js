@@ -64,3 +64,19 @@ function draw(t){
 }
 requestAnimationFrame(draw);
 }
+
+/* full-screen menu: built from the nav links, works on every page */
+{
+ const btn=document.querySelector("nav .menu"),links=[...document.querySelectorAll("nav ul li:not(:last-child) a")];
+ if(btn&&links.length){
+  const mo=document.createElement("div");mo.className="mo";mo.id="menu";mo.setAttribute("role","dialog");mo.setAttribute("aria-modal","true");mo.setAttribute("aria-label","Menu");
+  mo.innerHTML=`<button class="mx" type="button">Close ✕</button><ol>${links.map((a,i)=>`<li><a href="${a.getAttribute("href")}" style="transition-delay:${.04*i}s">${a.textContent}</a></li>`).join("")}</ol><p class="mf M">niko_builds · Athens · worldwide</p>`;
+  document.body.appendChild(mo);
+  btn.setAttribute("aria-controls","menu");btn.setAttribute("aria-expanded","false");
+  const set=on=>{mo.classList.toggle("on",on);document.body.classList.toggle("mopen",on);btn.setAttribute("aria-expanded",on)};
+  btn.addEventListener("click",e=>{e.preventDefault();set(!mo.classList.contains("on"))});
+  mo.querySelector(".mx").addEventListener("click",()=>set(false));
+  mo.addEventListener("click",e=>{if(e.target.closest("a"))set(false)});
+  addEventListener("keydown",e=>{if(e.key==="Escape")set(false)});
+ }
+}

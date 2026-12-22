@@ -48,7 +48,7 @@
 
 <section id="work" style="padding-bottom:clamp(60px,8vw,120px)">
  <div class="w head">
-  <div><p class="M">[ 01 // Film.archive ]</p><h2 class="X">Films &amp; <span class="S">experiments.</span></h2></div>
+  <div><p class="M">[ 01 // Film.archive ]</p><h2 class="X">Selected <span class="S">film.</span></h2></div>
   <p class="M" id="cnt"></p>
  </div>
 
@@ -69,9 +69,6 @@
  </a>
  </div>
 
- <p class="w M" style="margin-top:clamp(40px,5vw,70px)">Reels &amp; experiments</p>
- <div class="rail" id="rail" tabindex="0" aria-label="Reels and experiments" style="padding-top:22px"></div>
- <div class="w rnav"><a class="M" href="#">View full archive →</a><div class="arrows"><button id="pv" aria-label="Previous">←</button><button id="nx" aria-label="Next">→</button></div></div>
 </section>
 
 <div class="band"><div class="track X" id="band"></div></div>
@@ -166,26 +163,7 @@ const dup=a=>[...a,...a];
 $("tools").innerHTML=dup(["Higgsfield","Nano Banana","Claude","Codex","ElevenLabs","n8n","Firefly","Premiere Pro"]).map(t=>`<span>${t}</span><em>_</em>`).join("");
 $("band").innerHTML=dup(["Idea","<span class='S'>to</span> Film","Directed by hand","Rendered by AI","Athens","Est. MMXXVI"]).map(t=>`<span>${t}</span><em style="color:var(--ac);font-style:normal;font-size:.9em">_</em>`).join("");
 
-/* B&W placeholder frames — swap with mp4 previews via data-src */
-const g=(bg,ink,body)=>`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" fill="${bg}"/><g fill="none" stroke="${ink}" stroke-width="2.2">${body}</g></svg>`;
-const films=[
- ["Kailasa Temple","AI reel","kailasa",g("#dcdbd7","#151515",'<path d="M40 420V300H360V420M70 300V250H330V300M100 250V215H300V250M140 215L200 90L260 215M165 215L200 140L235 215M80 420V330M120 420V330M280 420V330M320 420V330M180 420V365Q200 340 220 365V420"/>'),0],
- ["Sagrada Família","AI reel","sagrada",g("#111","#cfcecb",'<path d="M70 470V200L95 70L120 200V470M150 470V160L180 30L210 160V470M240 470V180L265 60L290 180V470M320 470V210L340 110L360 210V470M70 300H360M70 380H360"/>'),1],
- ["The Peak","Exploration series · ep. 01","peak",g("#0d0d0d","#d9d8d4",'<path d="M-10 470L130 230L190 300L280 120L420 470"/><path d="M280 120V60" stroke-dasharray="5 6"/><circle cx="280" cy="120" r="7" fill="#ff5a1f" stroke="none"/>'),1,"wide"],
- ["Collage library","Built · free stickers","library",g("#e6e5e1","#111",'<rect x="70" y="90" width="150" height="190" transform="rotate(-6 145 185)"/><rect x="180" y="200" width="160" height="200" transform="rotate(5 260 300)"/><circle cx="130" cy="380" r="45"/>'),0,"","https://nackythearchi-collab.github.io/Library/"]
-];
-$("cnt").textContent="01 film // "+String(films.length).padStart(2,"0")+" experiments";
-$("rail").innerHTML=films.map(([n,c,s,svg,dk,wide,href],i)=>`<a class="it ${wide||""}" href="${href||"#"}">
- <div class="fr ${dk?"dk":""}">${svg}<video muted loop playsinline preload="none" hidden data-src="previews/${s}.mp4"></video><span class="n M">${String(i+1).padStart(2,"0")}</span></div>
- <div class="cap"><h3 class="X">${n}</h3><span class="M">${c}</span></div></a>`).join("");
-
-/* try local previews; keep drawn frame if missing */
-document.querySelectorAll("video[data-src]").forEach(v=>{v.src=v.dataset.src;v.addEventListener("canplay",()=>{v.hidden=false;v.play().catch(()=>{})},{once:true});v.addEventListener("error",()=>v.remove(),{once:true});v.load()});
-
-const rail=$("rail"),step=()=>rail.querySelector(".it").offsetWidth+30;
-$("nx").onclick=()=>rail.scrollBy({left:step(),behavior:"smooth"});
-$("pv").onclick=()=>rail.scrollBy({left:-step(),behavior:"smooth"});
-rail.addEventListener("keydown",e=>{if(e.key==="ArrowRight")$("nx").click();if(e.key==="ArrowLeft")$("pv").click()});
+$("cnt").textContent="01 film // premiere 05.01.27";
 
 /* featured film: still image + countdown */
 {

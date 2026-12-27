@@ -394,9 +394,11 @@ section.tight{padding-top:clamp(30px,4vw,60px)}
 
 
 /* Casa Limone making-of card */
-.lim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);margin-top:clamp(16px,2vw,28px);border:1px solid #242423;background:#0a0a0a;transition:border-color .3s}
+.lim{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);margin-top:clamp(16px,2vw,28px);border:1px solid #242423;background:#0a0a0a;transition:border-color .3s}
 .lim:hover{border-color:var(--ink)}
-.limv{position:relative;aspect-ratio:4/3;overflow:hidden;background:#f1e7d8}
+.limv{position:relative;aspect-ratio:3/4;overflow:hidden;background:#f1e7d8}
+.limv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.lim:hover .limv img{transform:scale(1.03)}
 .limv .rm{position:absolute;top:0;bottom:0}
 .r1{left:0;width:27%;background:#e9618a}.r2{left:27%;width:24%;background:#2f9e9a}.r3{left:51%;width:26%;background:#3b5bd6}.r4{left:77%;right:0;background:#e2703a}
 .arch{position:absolute;bottom:26%;width:15%;height:42%;background:#f1e7d8;border-radius:999px 999px 0 0}
@@ -408,7 +410,8 @@ section.tight{padding-top:clamp(30px,4vw,60px)}
 .limv .soon{position:absolute;left:14px;top:14px;right:auto;bottom:auto;width:auto;height:auto;min-height:0;display:inline-block;line-height:1.4;padding:6px 10px;border:1px solid #1b1b1b;color:#1b1b1b;background:rgba(241,231,216,.85)}
 .limt{display:flex;flex-direction:column;padding:clamp(22px,2.6vw,40px)}
 .limt h3{font-size:clamp(30px,3.6vw,58px);margin:12px 0 14px}
-.limt .lg{color:var(--mid);max-width:34em;font-size:16px}
+.limt .lg{color:var(--mid);max-width:34em;font-size:17px}
+.limt{justify-content:center}
 .limf{display:flex;justify-content:space-between;margin-top:auto;padding-top:24px;color:#c4a882}
 @media(max-width:860px){.lim{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.lemon{transition:none}}

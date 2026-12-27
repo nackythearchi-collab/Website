@@ -7,7 +7,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 Geist,"Hel
 body::after{content:"";position:fixed;inset:0;background:var(--grain);pointer-events:none;z-index:50;opacity:.6}
 a{color:inherit;text-decoration:none}
 .X{font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:800;text-transform:uppercase;letter-spacing:-.025em;line-height:.95}
-.S{font-family:"Bodoni Moda",Didot,Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.03em;color:#9b9a95;font-stretch:100%}
+.S{font-family:"Bodoni Moda",Didot,Georgia,serif;font-style:italic;font-weight:500;font-optical-sizing:none;font-variation-settings:"opsz" 11;text-transform:none;letter-spacing:-.03em;color:#9b9a95;font-stretch:100%}
 .M{font-family:"Martian Mono",ui-monospace,monospace;font-stretch:112%;font-weight:300;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);line-height:1.7}
 h1,h2,.sc h3,.fin h2{text-shadow:0 0 18px rgba(255,255,255,.14),0 0 60px rgba(255,255,255,.07),0 0 120px rgba(196,168,130,.07)}
 h1 .S,h2 .S{text-shadow:0 0 30px rgba(255,255,255,.08)}

@@ -59,7 +59,7 @@
  <!-- Featured film. Set data-release to the premiere (local time, e.g. 2027-01-15T20:00) to start the countdown.
       Drop the opening-scene still at films/warm-regards.jpg to replace the built title frame. -->
  <div class="w">
- <a class="feat" id="feat" href="./#films" data-release="2027-01-05T21:41:00+02:00" data-still="films/warm-regards.jpg" aria-label="Warm Regards, a niko_builds film, coming soon">
+ <a class="feat" id="feat" href="./#films" data-still="films/warm-regards.jpg" aria-label="Warm Regards, a niko_builds film, coming soon">
   <div class="fstage">
    <div class="city" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
    <div class="rain" aria-hidden="true"></div>
@@ -72,16 +72,17 @@
   </div>
  </a>
 
- <a class="lim" href="./#films" aria-label="Un altro limone, a film by arcloud, making-of coming soon">
+ <a class="lim" href="./#films" aria-label="Un altro limone, a film by arcloud, premieres 13 January 2027">
   <div class="limv">
    <img src="films/un-altro-limone.jpg" alt="Poster for Un altro limone: a guest in a lemon shirt on a striped sun lounger, a waiter in green holding a red drink with a lemon slice, in front of a pink wall with a blue arch above a pool" width="1080" height="1440" loading="lazy">
-   <span class="soon M">Making-of // soon</span>
+   <span class="soon M">Premiere 13.01.27</span>
   </div>
   <div class="limt">
    <p class="M">Behind the scenes // a film by arcloud</p>
    <h3 class="X">Un altro <span class="S">limone.</span></h3>
    <p class="lg">One guest, one waiter, one more lemon. Set in Casa Limone, a pop-art Mediterranean house with one colour per room, built in Blender, shot with AI and cut frame by frame. The film premieres on arcloud. The making-of lands here: the set, the prompts, the edit.</p>
-   <div class="limf M"><span>Studio // arcloud →</span><span>In the making</span></div>
+   <div class="limf M"><span>Premiere // 13.01.27 · 21:41</span><span>Studio // arcloud →</span></div>
+    <div class="cd" id="cd2" aria-live="off" style="margin-top:18px"><div><b id="c2-d">--</b><span class="M">days</span></div><div><b id="c2-h">--</b><span class="M">hrs</span></div><div><b id="c2-m">--</b><span class="M">min</span></div><div><b id="c2-s">--</b><span class="M">sec</span></div></div>
   </div>
  </a>
  </div>
@@ -180,7 +181,7 @@ const dup=a=>[...a,...a];
 $("tools").innerHTML=dup(["Higgsfield","Nano Banana","Claude","Codex","ElevenLabs","n8n","Firefly","Premiere Pro"]).map(t=>`<span>${t}</span><em>_</em>`).join("");
 $("band").innerHTML=dup(["Idea","<span class='S'>to</span> Film","Directed by hand","Rendered by AI","Athens","Est. MMXXVI"]).map(t=>`<span>${t}</span><em style="color:var(--ac);font-style:normal;font-size:.9em">_</em>`).join("");
 
-$("cnt").textContent="02 films // 01 premiere · 01 in the making";
+$("cnt").textContent="02 films // premiere 13.01 · 01 coming soon";
 
 /* featured film: still image + countdown */
 {
@@ -205,3 +206,7 @@ $("qs").innerHTML=qs.map(([q,a],i)=>`<details><summary><span class="M">${String(
 
 fetch("https://nackythearchi-collab.github.io/Library/manifest.json").then(r=>r.json()).then(m=>{$("rcount").textContent=(m.assets||[]).length}).catch(()=>{});
 }</script>
+<script>/* Un altro limone countdown */
+{const rel=new Date("2027-01-13T21:41:00+02:00"),pad=n=>String(n).padStart(2,"0"),q=s=>document.getElementById(s);
+ const tk=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;q("c2-d").textContent=pad(D);q("c2-h").textContent=pad(Math.floor(d/36e5));d%=36e5;q("c2-m").textContent=pad(Math.floor(d/6e4));q("c2-s").textContent=pad(Math.floor(d%6e4/1e3));if(rel<=Date.now()){const b=document.querySelector(".lim .soon");if(b)b.textContent="Out now"}};
+ tk();setInterval(tk,1000);}</script>

@@ -75,20 +75,21 @@
   <p class="M" style="max-width:30em;text-align:right">Short films where the place is the main character // the making-of lives behind the scenes</p>
  </div>
  <div class="films2">
-  <a class="lim" href="bts.html#work" aria-label="Un altro limone, a film by arcloud, coming soon">
-   <div class="limv"><img src="films/un-altro-limone.jpg" alt="Poster for Un altro limone: a guest in a lemon shirt on a striped lounger and a waiter in green holding a red drink with a lemon slice, in front of a pink wall and a blue arch" width="1080" height="1440" loading="lazy"><span class="soon M">Coming soon</span></div>
+  <a class="lim" href="bts.html#work" aria-label="Un altro limone, a film by arcloud, premieres 13 January 2027">
+   <div class="limv"><img src="films/un-altro-limone.jpg" alt="Poster for Un altro limone: a guest in a lemon shirt on a striped lounger and a waiter in green holding a red drink with a lemon slice, in front of a pink wall and a blue arch" width="1080" height="1440" loading="lazy"><span class="soon M">Premiere 13.01.27</span></div>
    <div class="limt">
     <p class="M">A film by arcloud // Casa Limone</p>
     <h3 class="X">Un altro <span class="S">limone.</span></h3>
     <p class="lg">One guest, one waiter, one more lemon. A pop-art Mediterranean house with one colour per room, built in Blender and shot with AI.</p>
-    <div class="limf M"><span>Making-of →</span><span>In the making</span></div>
+    <div class="limf M"><span>Premiere // 13.01.27 · 21:41</span><span>Making-of →</span></div>
+    <div class="cd" id="cd2" aria-live="off" style="margin-top:18px"><div><b id="c2-d">--</b><span class="M">days</span></div><div><b id="c2-h">--</b><span class="M">hrs</span></div><div><b id="c2-m">--</b><span class="M">min</span></div><div><b id="c2-s">--</b><span class="M">sec</span></div></div>
    </div>
   </a>
-  <a class="feat" id="feat" href="bts.html#work" data-release="2027-01-05T21:41:00+02:00" data-still="films/warm-regards.jpg" aria-label="Warm Regards, premieres 5 January 2027">
-   <div class="fstage"><span class="soon M">Premiere 05.01.27</span></div>
+  <a class="feat" id="feat" href="bts.html#work" data-still="films/warm-regards.jpg" aria-label="Warm Regards, a niko_builds film, coming soon">
+   <div class="fstage"><span class="soon M">Coming soon</span></div>
    <div class="fbar">
     <div><p class="M">A niko_builds film</p><h3 class="X">Warm <span class="S">Regards.</span></h3><p class="lg">Two colleagues want a drink. Their AI assistant has other plans. A short film about what AI is doing to how we talk.</p></div>
-    <div class="cd" id="cd" aria-live="off"><div><b id="cd-d">--</b><span class="M">days</span></div><div><b id="cd-h">--</b><span class="M">hrs</span></div><div><b id="cd-m">--</b><span class="M">min</span></div><div><b id="cd-s">--</b><span class="M">sec</span></div></div>
+    <p class="M" style="text-align:right">Premiere date<br><b style="font:800 clamp(22px,2.4vw,34px) Archivo,sans-serif;font-stretch:125%;color:var(--ink);letter-spacing:-.02em">SOON</b></p>
    </div>
   </a>
  </div>
@@ -171,11 +172,12 @@ const ph=[["Brief","You send drawings, references and mood. One 30-minute call."
 $("ph").style.gridTemplateColumns="repeat(auto-fit,minmax(220px,1fr))";
 $("ph").innerHTML=ph.map(([h,p],i)=>`<div class="p"><span class="M">Phase 0${i+1}</span><span class="no M">0${i+1}/04</span><h3 class="X">${h}</h3><p>${p}</p></div>`).join("");
 
-/* Warm Regards still + countdown */
-{const f=$("feat"),st=f.dataset.still,im=new Image();im.onload=()=>{f.querySelector(".fstage").style.backgroundImage=`url("${st}")`;f.classList.add("has-still")};im.src=st;
- const rel=new Date(f.dataset.release),pad=n=>String(n).padStart(2,"0");
- const tick=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;$("cd-d").textContent=pad(D);$("cd-h").textContent=pad(Math.floor(d/36e5));d%=36e5;$("cd-m").textContent=pad(Math.floor(d/6e4));$("cd-s").textContent=pad(Math.floor(d%6e4/1e3))};
- tick();setInterval(tick,1000);}
+/* Warm Regards still */
+{const f=$("feat"),st=f.dataset.still,im=new Image();im.onload=()=>{f.querySelector(".fstage").style.backgroundImage=`url("${st}")`;f.classList.add("has-still")};im.src=st;}
+/* Un altro limone countdown */
+{const rel=new Date("2027-01-13T21:41:00+02:00"),pad=n=>String(n).padStart(2,"0"),q=s=>document.getElementById(s);
+ const tk=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;q("c2-d").textContent=pad(D);q("c2-h").textContent=pad(Math.floor(d/36e5));d%=36e5;q("c2-m").textContent=pad(Math.floor(d/6e4));q("c2-s").textContent=pad(Math.floor(d%6e4/1e3));if(rel<=Date.now()){const b=document.querySelector(".lim .soon");if(b)b.textContent="Out now"}};
+ tk();setInterval(tk,1000);}
 }</script>
 </body>
 </html>

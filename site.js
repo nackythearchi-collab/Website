@@ -70,7 +70,7 @@ requestAnimationFrame(draw);
  const btn=document.querySelector("nav .menu"),links=[...document.querySelectorAll("nav ul li:not(:last-child) a")];
  if(btn&&links.length){
   const mo=document.createElement("div");mo.className="mo";mo.id="menu";mo.setAttribute("role","dialog");mo.setAttribute("aria-modal","true");mo.setAttribute("aria-label","Menu");
-  mo.innerHTML=`<button class="mx" type="button">Close ✕</button><ol>${links.map((a,i)=>`<li><a href="${a.getAttribute("href")}" style="transition-delay:${.04*i}s">${a.textContent}</a></li>`).join("")}</ol><p class="mf M">niko_builds · Athens · worldwide</p>`;
+  mo.innerHTML=`<button class="mx" type="button">Close ✕</button><ol>${links.map((a,i)=>`<li><a href="${a.getAttribute("href")}" style="transition-delay:${.04*i}s">${a.textContent}</a></li>`).join("")}</ol><p class="mf M">${document.querySelector("nav .logo").textContent.trim().replace(/\s*\\$/,"")} · Athens · worldwide</p>`;
   document.body.appendChild(mo);
   btn.setAttribute("aria-controls","menu");btn.setAttribute("aria-expanded","false");
   const set=on=>{mo.classList.toggle("on",on);document.body.classList.toggle("mopen",on);btn.setAttribute("aria-expanded",on)};

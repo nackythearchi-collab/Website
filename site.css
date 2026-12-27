@@ -41,6 +41,7 @@ nav ul a{color:var(--ink);font-weight:700}nav ul a:hover{color:var(--ac)}
 .menu i{width:24px;height:7px;border-block:1px solid var(--ink);position:relative}
 .menu i::after{content:"";position:absolute;left:0;right:0;top:2px;border-top:1px solid var(--ink)}
 @media(max-width:900px){nav ul li:not(:last-child){display:none}}
+@media(min-width:901px){nav ul li:has(>.menu){display:none}}
 /* full-screen menu */
 .mo{position:fixed;inset:0;z-index:60;background:rgba(5,5,5,.99);display:flex;flex-direction:column;justify-content:center;padding:calc(90px + env(safe-area-inset-top,0px)) max(6vw,24px) 60px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
 .mo.on{opacity:1;visibility:visible}

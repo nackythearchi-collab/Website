@@ -43,7 +43,7 @@ function draw(t){
  cx.clearRect(0,0,W,H);cx.lineWidth=1;
  lines("#141414");
  if(mx>-900){
-  const r=cx.createRadialGradient(mx,my,0,mx,my,300);r.addColorStop(0,"rgba(255,255,255,.28)");r.addColorStop(.45,"rgba(255,140,90,.08)");r.addColorStop(1,"rgba(255,255,255,0)");
+  const r=cx.createRadialGradient(mx,my,0,mx,my,300);r.addColorStop(0,"rgba(255,255,255,.28)");r.addColorStop(.45,"rgba(196,168,130,.08)");r.addColorStop(1,"rgba(255,255,255,0)");
   lines(r);
   cx.fillStyle=r;for(let x=0;x<W+G;x+=G)for(let y=0;y<H+G;y+=G){const d=Math.hypot(x-mx,y-my);if(d<300)cx.fillRect(x-1.5,y-1.5,3,3)}
  }
@@ -53,8 +53,8 @@ function draw(t){
   const flick=b.life*(.55+Math.random()*.45);
   const path=[];for(let i=0;i<b.pts.length-1;i++){const seg=jag(b.pts[i],b.pts[i+1],b.hot?9:5);path.push(...(i?seg.slice(1):seg))}
   cx.beginPath();path.forEach(([x,y],i)=>i?cx.lineTo(x,y):cx.moveTo(x,y));
-  cx.strokeStyle=`rgba(255,90,31,${.07*flick})`;cx.lineWidth=7*b.w;cx.stroke();
-  cx.strokeStyle=`rgba(255,170,120,${.18*flick})`;cx.lineWidth=2.4;cx.stroke();
+  cx.strokeStyle=`rgba(196,168,130,${.09*flick})`;cx.lineWidth=7*b.w;cx.stroke();
+  cx.strokeStyle=`rgba(232,213,176,${.2*flick})`;cx.lineWidth=2.4;cx.stroke();
   cx.strokeStyle=`rgba(255,255,255,${.38*flick})`;cx.lineWidth=1;cx.stroke();
   const [ex,ey]=b.pts[b.pts.length-1];cx.fillStyle=`rgba(255,255,255,${.4*flick})`;cx.fillRect(ex-2,ey-2,4,4);
   b.life-=b.decay;

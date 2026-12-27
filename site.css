@@ -1,4 +1,4 @@
-:root{color-scheme:dark;--bg:#050505;--ink:#ecebe7;--mid:#8d8c88;--dim:#4f4e4b;--line:#1c1c1b;--card:#0c0c0c;--ac:#ff5a1f;
+:root{color-scheme:dark;--bg:#080808;--ink:#f0ede8;--mid:#a0998f;--dim:#55514b;--line:#1d1c1a;--card:#0e0e0d;--ac:#c4a882;--acc2:#e8d5b0;
  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -9,7 +9,7 @@ a{color:inherit;text-decoration:none}
 .X{font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:800;text-transform:uppercase;letter-spacing:-.025em;line-height:.95}
 .S{font-family:"Bodoni Moda",Didot,Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.03em;color:#9b9a95;font-stretch:100%}
 .M{font-family:"Martian Mono",ui-monospace,monospace;font-stretch:112%;font-weight:300;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);line-height:1.7}
-h1,h2,.sc h3,.fin h2{text-shadow:0 0 18px rgba(255,255,255,.14),0 0 60px rgba(255,255,255,.07),0 0 120px rgba(255,90,31,.07)}
+h1,h2,.sc h3,.fin h2{text-shadow:0 0 18px rgba(255,255,255,.14),0 0 60px rgba(255,255,255,.07),0 0 120px rgba(196,168,130,.07)}
 h1 .S,h2 .S{text-shadow:0 0 30px rgba(255,255,255,.08)}
 .quote q{text-shadow:0 0 40px rgba(255,255,255,.12)}
 .w{max-width:1700px;margin-inline:auto;padding-left:max(6vw,20px,env(safe-area-inset-left,0px));padding-right:max(6vw,20px,env(safe-area-inset-right,0px))}
@@ -279,7 +279,7 @@ section.tight{padding-top:clamp(30px,4vw,60px)}
 /* upload */
 .up{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(16px,2vw,32px);margin-top:56px;align-items:start}
 .drop{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:460px;border:1px dashed #3a3a38;background:rgba(10,10,10,.85);cursor:pointer;text-align:center;padding:28px;transition:border-color .25s,background .25s}
-.drop:hover,.drop.over{border-color:var(--ac);background:rgba(255,90,31,.04)}
+.drop:hover,.drop.over{border-color:var(--ac);background:rgba(196,168,130,.05)}
 .drop:focus-within{outline:1px solid var(--ac);outline-offset:4px}
 .drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
 .drop .ic{width:74px;height:74px;border:1px solid #3a3a38;display:grid;place-items:center;font-size:28px;color:var(--ac);font-family:Geist,sans-serif;font-weight:300}
@@ -319,7 +319,7 @@ section.tight{padding-top:clamp(30px,4vw,60px)}
 .frm .btn{width:100%;justify-content:center;margin-top:26px;cursor:pointer}
 .frm .btn[aria-busy=true]{opacity:.6;pointer-events:none}
 .hp{position:absolute;left:-9999px}
-.done{border:1px solid var(--ac);background:rgba(255,90,31,.05);padding:clamp(24px,3vw,44px)}
+.done{border:1px solid var(--ac);background:rgba(196,168,130,.05);padding:clamp(24px,3vw,44px)}
 .done h3{font-size:clamp(28px,3.4vw,52px);margin:16px 0 14px}
 .done p{color:var(--mid);max-width:32em}
 @media(max-width:980px){.up{grid-template-columns:minmax(0,1fr)}}
@@ -376,7 +376,7 @@ section.tight{padding-top:clamp(30px,4vw,60px)}
 .rain{position:absolute;inset:0;background:repeating-linear-gradient(100deg,transparent 0 14px,rgba(255,255,255,.035) 14px 15px);mix-blend-mode:screen}
 .fstage::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 40%,rgba(0,0,0,.65));pointer-events:none}
 .ttl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;z-index:1;text-align:center}
-.tw{font:500 clamp(26px,4.6vw,72px) "Martian Mono",ui-monospace,monospace;font-stretch:100%;letter-spacing:.08em;color:#fff3e2;text-shadow:0 0 18px rgba(255,190,120,.55),0 0 50px rgba(255,150,80,.3)}
+.tw{font:500 clamp(26px,4.6vw,72px) "Martian Mono",ui-monospace,monospace;font-stretch:100%;letter-spacing:.08em;color:#fff3e2;text-shadow:0 0 18px rgba(232,213,176,.5),0 0 50px rgba(196,168,130,.3)}
 .us{font-weight:500;color:#ffd7ad;animation:blink 1.05s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .by{font:300 clamp(10px,1vw,14px) "Martian Mono",monospace;letter-spacing:.32em;color:#e9dccb}

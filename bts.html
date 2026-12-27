@@ -56,22 +56,7 @@
   <p class="M" id="cnt"></p>
  </div>
 
- <!-- Featured film. Set data-release to the premiere (local time, e.g. 2027-01-15T20:00) to start the countdown.
-      Drop the opening-scene still at films/warm-regards.jpg to replace the built title frame. -->
  <div class="w">
- <a class="feat" id="feat" href="./#films" data-still="films/warm-regards.jpg" aria-label="Warm Regards, a niko_builds film, coming soon">
-  <div class="fstage">
-   <div class="city" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-   <div class="rain" aria-hidden="true"></div>
-   <div class="ttl"><span class="tw">WARM REGARDS<b class="us">_</b></span><span class="by">A NIKO_BUILDS FILM</span><span class="ts">[21:41:07]</span></div>
-   <span class="soon M">Coming soon</span>
-  </div>
-  <div class="fbar">
-   <div><p class="M">Featured // niko_builds film</p><h3 class="X">Warm <span class="S">Regards.</span></h3><p class="lg">Two colleagues want a drink. Their AI assistant has other plans. A short film about what AI is doing to how we talk.</p></div>
-   <div class="cd" id="cd" aria-live="off"><div><b id="cd-d">--</b><span class="M">days</span></div><div><b id="cd-h">--</b><span class="M">hrs</span></div><div><b id="cd-m">--</b><span class="M">min</span></div><div><b id="cd-s">--</b><span class="M">sec</span></div></div>
-  </div>
- </a>
-
  <a class="lim" href="./#films" aria-label="Un altro limone, a film by arcloud, premieres 13 January 2027">
   <div class="limv">
    <img src="films/un-altro-limone.jpg" alt="Poster for Un altro limone: a guest in a lemon shirt on a striped sun lounger, a waiter in green holding a red drink with a lemon slice, in front of a pink wall with a blue arch above a pool" width="1080" height="1440" loading="lazy">
@@ -83,6 +68,20 @@
    <p class="lg">One guest, one waiter, one more lemon. Set in Casa Limone, a pop-art Mediterranean house with one colour per room, built in Blender, shot with AI and cut frame by frame. The film premieres on arcloud. The making-of lands here: the set, the prompts, the edit.</p>
    <div class="limf M"><span>Premiere // 13.01.27 · 21:41</span><span>Studio // arcloud →</span></div>
     <div class="cd" id="cd2" aria-live="off" style="margin-top:18px"><div><b id="c2-d">--</b><span class="M">days</span></div><div><b id="c2-h">--</b><span class="M">hrs</span></div><div><b id="c2-m">--</b><span class="M">min</span></div><div><b id="c2-s">--</b><span class="M">sec</span></div></div>
+  </div>
+ </a>
+
+ <a class="lim" id="wr" href="./#films" aria-label="Warm Regards, a film by arcloud, premieres 26 January 2027">
+  <div class="limv">
+   <img src="films/warm-regards-poster.jpg" alt="Poster for Warm Regards: a man with curly hair and glasses stares wide-eyed at the camera while a blue text-selection highlight covers half his mouth" width="1080" height="1440" loading="lazy">
+   <span class="soon M">Premiere 26.01.27</span>
+  </div>
+  <div class="limt">
+   <p class="M">Behind the scenes // a film by arcloud</p>
+   <h3 class="X">Warm <span class="S">Regards.</span></h3>
+   <p class="lg">Two colleagues want a drink. Their AI assistant has other plans. A short film about what AI is doing to how we talk. The film premieres on arcloud; the making-of lands here.</p>
+   <div class="limf M"><span>Premiere // 26.01.27 · 21:41</span><span>Studio // arcloud →</span></div>
+    <div class="cd" id="cd3" aria-live="off" style="margin-top:18px"><div><b id="c3-d">--</b><span class="M">days</span></div><div><b id="c3-h">--</b><span class="M">hrs</span></div><div><b id="c3-m">--</b><span class="M">min</span></div><div><b id="c3-s">--</b><span class="M">sec</span></div></div>
   </div>
  </a>
  </div>
@@ -181,18 +180,8 @@ const dup=a=>[...a,...a];
 $("tools").innerHTML=dup(["Higgsfield","Nano Banana","Claude","Codex","ElevenLabs","n8n","Firefly","Premiere Pro"]).map(t=>`<span>${t}</span><em>_</em>`).join("");
 $("band").innerHTML=dup(["Idea","<span class='S'>to</span> Film","Directed by hand","Rendered by AI","Athens","Est. MMXXVI"]).map(t=>`<span>${t}</span><em style="color:var(--ac);font-style:normal;font-size:.9em">_</em>`).join("");
 
-$("cnt").textContent="02 films // premiere 13.01 · 01 coming soon";
+$("cnt").textContent="02 films // premieres 13.01 · 26.01";
 
-/* featured film: still image + countdown */
-{
- const f=$("feat"),st=f.dataset.still;
- if(st){const im=new Image();im.onload=()=>{f.querySelector(".fstage").style.backgroundImage=`url("${st}")`;f.classList.add("has-still")};im.src=st}
- const rel=f.dataset.release?new Date(f.dataset.release):null,pad=n=>String(n).padStart(2,"0");
- if(!rel||isNaN(rel)){$("cd").innerHTML='<p class="M" style="text-align:right">Premiere date<br><b style="font:800 clamp(22px,2.4vw,34px) Archivo,sans-serif;font-stretch:125%;color:var(--ink);letter-spacing:-.02em">SOON</b></p>'}
- else{const tick=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;const H=Math.floor(d/36e5);d%=36e5;const M=Math.floor(d/6e4),S=Math.floor(d%6e4/1e3);
-  $("cd-d").textContent=pad(D);$("cd-h").textContent=pad(H);$("cd-m").textContent=pad(M);$("cd-s").textContent=pad(S);
-  if(rel-Date.now()<=0){f.querySelector(".soon").textContent="Out now";clearInterval(t)}};const t=setInterval(tick,1000);tick()}
-}
 
 const caps=[["Creative direction","Story, look and shot list decided before the first generation."],["niko_builds film","Short films directed frame by frame, made mostly with AI."],["Worldbuilding","Places, light and atmosphere that feel real on screen."],["Mixed-media animation","Drawing on footage, paper cut-outs, moving linework."],["Video editing","Pacing built for retention, cut for the platform."],["Colour grading","A warm, muted, film-like finish."],["Sound design","Voice, score and the small sounds that sell a shot."],["Automation","n8n and Claude systems that remove the busywork."]];
 $("idx").innerHTML=caps.map(([h,p],i)=>`<div class="row"><span class="M">${String(i+1).padStart(2,"0")}</span><h3 class="X">${h}</h3><p>${p}</p></div>`).join("");
@@ -208,5 +197,10 @@ fetch("https://nackythearchi-collab.github.io/Library/manifest.json").then(r=>r.
 }</script>
 <script>/* Un altro limone countdown */
 {const rel=new Date("2027-01-13T21:41:00+02:00"),pad=n=>String(n).padStart(2,"0"),q=s=>document.getElementById(s);
- const tk=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;q("c2-d").textContent=pad(D);q("c2-h").textContent=pad(Math.floor(d/36e5));d%=36e5;q("c2-m").textContent=pad(Math.floor(d/6e4));q("c2-s").textContent=pad(Math.floor(d%6e4/1e3));if(rel<=Date.now()){const b=document.querySelector(".lim .soon");if(b)b.textContent="Out now"}};
- tk();setInterval(tk,1000);}</script>
+ const tk=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;q("c2-d").textContent=pad(D);q("c2-h").textContent=pad(Math.floor(d/36e5));d%=36e5;q("c2-m").textContent=pad(Math.floor(d/6e4));q("c2-s").textContent=pad(Math.floor(d%6e4/1e3));if(rel<=Date.now()){const b=document.querySelector(".lim:not(#wr) .soon");if(b)b.textContent="Out now"}};
+ tk();setInterval(tk,1000);}
+/* Warm Regards countdown */
+{const rel=new Date("2027-01-26T21:41:00+02:00"),pad=n=>String(n).padStart(2,"0"),q=s=>document.getElementById(s);
+ const tk=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;q("c3-d").textContent=pad(D);q("c3-h").textContent=pad(Math.floor(d/36e5));d%=36e5;q("c3-m").textContent=pad(Math.floor(d/6e4));q("c3-s").textContent=pad(Math.floor(d%6e4/1e3));if(rel<=Date.now()){const b=document.querySelector("#wr .soon");if(b)b.textContent="Out now"}};
+ tk();setInterval(tk,1000);}
+</script>

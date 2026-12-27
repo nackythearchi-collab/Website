@@ -52,7 +52,7 @@
 
 <section id="work" style="padding-bottom:clamp(60px,8vw,120px)">
  <div class="w head">
-  <div><p class="M">[ 01 // Film.archive ]</p><h2 class="X">Selected <span class="S">film.</span></h2></div>
+  <div><p class="M">[ 01 // Film.archive ]</p><h2 class="X">Selected <span class="S">films.</span></h2></div>
   <p class="M" id="cnt"></p>
  </div>
 
@@ -69,6 +69,22 @@
   <div class="fbar">
    <div><p class="M">Featured // niko_builds film</p><h3 class="X">Warm <span class="S">Regards.</span></h3><p class="lg">Two colleagues want a drink. Their AI assistant has other plans. A short film about what AI is doing to how we talk.</p></div>
    <div class="cd" id="cd" aria-live="off"><div><b id="cd-d">--</b><span class="M">days</span></div><div><b id="cd-h">--</b><span class="M">hrs</span></div><div><b id="cd-m">--</b><span class="M">min</span></div><div><b id="cd-s">--</b><span class="M">sec</span></div></div>
+  </div>
+ </a>
+
+ <a class="lim" href="https://arcloudstudio.netlify.app/" target="_blank" rel="noopener" aria-label="Casa Limone, an arcloud film, making-of coming soon">
+  <div class="limv" aria-hidden="true">
+   <div class="rm r1"></div><div class="rm r2"></div><div class="rm r3"></div><div class="rm r4"></div>
+   <div class="arch a1"></div><div class="arch a2"></div>
+   <div class="pool"></div>
+   <div class="lemon"><i></i></div>
+   <span class="soon M">Making-of // soon</span>
+  </div>
+  <div class="limt">
+   <p class="M">Behind the scenes // an arcloud film</p>
+   <h3 class="X">Casa <span class="S">Limone.</span></h3>
+   <p class="lg">A pop-art Mediterranean house, one colour per room, and a single lemon that leads you through it. Built in Blender, shot with AI, cut frame by frame. The film premieres on arcloud. The making-of lands here: the set, the prompts, the edit.</p>
+   <div class="limf M"><span>Studio // arcloud →</span><span>In the making</span></div>
   </div>
  </a>
  </div>
@@ -167,7 +183,7 @@ const dup=a=>[...a,...a];
 $("tools").innerHTML=dup(["Higgsfield","Nano Banana","Claude","Codex","ElevenLabs","n8n","Firefly","Premiere Pro"]).map(t=>`<span>${t}</span><em>_</em>`).join("");
 $("band").innerHTML=dup(["Idea","<span class='S'>to</span> Film","Directed by hand","Rendered by AI","Athens","Est. MMXXVI"]).map(t=>`<span>${t}</span><em style="color:var(--ac);font-style:normal;font-size:.9em">_</em>`).join("");
 
-$("cnt").textContent="01 film // premiere 05.01.27";
+$("cnt").textContent="02 films // 01 premiere · 01 in the making";
 
 /* featured film: still image + countdown */
 {

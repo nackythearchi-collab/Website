@@ -392,6 +392,27 @@ section.tight{padding-top:clamp(30px,4vw,60px)}
 @media(max-width:640px){.fstage{aspect-ratio:4/3}.cd{width:100%;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){.us{animation:none}}
 
+
+/* Casa Limone making-of card */
+.lim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);margin-top:clamp(16px,2vw,28px);border:1px solid #242423;background:#0a0a0a;transition:border-color .3s}
+.lim:hover{border-color:var(--ink)}
+.limv{position:relative;aspect-ratio:4/3;overflow:hidden;background:#f1e7d8}
+.limv .rm{position:absolute;top:0;bottom:0}
+.r1{left:0;width:27%;background:#e9618a}.r2{left:27%;width:24%;background:#2f9e9a}.r3{left:51%;width:26%;background:#3b5bd6}.r4{left:77%;right:0;background:#e2703a}
+.arch{position:absolute;bottom:26%;width:15%;height:42%;background:#f1e7d8;border-radius:999px 999px 0 0}
+.a1{left:8%}.a2{left:58%;background:#1d1f3a}
+.pool{position:absolute;left:0;right:0;bottom:0;height:26%;background:repeating-linear-gradient(170deg,#7fd3e6 0 10px,#6ac4da 10px 20px)}
+.lemon{position:absolute;left:38%;top:30%;width:22%;aspect-ratio:1.35/1;background:radial-gradient(circle at 35% 35%,#fff27a,#f5d10d 60%,#d9b400);border-radius:50% 46% 50% 46%/58% 50% 58% 50%;transform:rotate(-18deg);box-shadow:0 18px 30px rgba(0,0,0,.35);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.lemon i{position:absolute;right:-9%;top:38%;width:16%;height:22%;background:#d9b400;border-radius:50%}
+.lim:hover .lemon{transform:rotate(8deg) translateY(-6px)}
+.limv .soon{position:absolute;left:14px;top:14px;right:auto;bottom:auto;width:auto;height:auto;min-height:0;display:inline-block;line-height:1.4;padding:6px 10px;border:1px solid #1b1b1b;color:#1b1b1b;background:rgba(241,231,216,.85)}
+.limt{display:flex;flex-direction:column;padding:clamp(22px,2.6vw,40px)}
+.limt h3{font-size:clamp(30px,3.6vw,58px);margin:12px 0 14px}
+.limt .lg{color:var(--mid);max-width:34em;font-size:16px}
+.limf{display:flex;justify-content:space-between;margin-top:auto;padding-top:24px;color:#c4a882}
+@media(max-width:860px){.lim{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.lemon{transition:none}}
+
 /* cursor */
 .cur{position:fixed;left:0;top:0;width:34px;height:34px;border:1px solid var(--ink);border-radius:50%;pointer-events:none;z-index:60;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;display:none}
 .cur.on{width:74px;height:74px;background:rgba(236,235,231,.06)}

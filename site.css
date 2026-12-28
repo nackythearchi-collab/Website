@@ -440,4 +440,4 @@ details{margin-bottom:6px}
 .faq{grid-template-columns:minmax(0,1fr)!important;gap:40px}
 .faq>div:first-child h2{max-width:16ch}
 .qend{margin-top:20px}
-#wr .limv .soon,#oh .limv .soon{top:auto!important;bottom:14px}
+#wr .limv .soon{top:auto!important;bottom:14px}

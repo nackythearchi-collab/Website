@@ -29,7 +29,7 @@ a.fc:hover .fi img:not([aria-hidden]){transform:scale(1.04)}
 .ft{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
 .ft h3{font-size:clamp(22px,2vw,28px);line-height:1.05}
 .ft>p:not(.M){color:var(--mid);font-size:15px;line-height:1.45}
-#wr .bd{top:auto;bottom:12px}
+#wr .bd,#oh .bd{top:auto;bottom:12px}
 .fcd{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);color:var(--mid)}
 .fcd b{color:var(--acc2);font-weight:500}
 .nx{border-style:dashed;opacity:.55}.nx .fi{display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,transparent 0 12px,rgba(196,168,130,.04) 12px 13px)}
@@ -96,7 +96,11 @@ a.fc:hover .fi img:not([aria-hidden]){transform:scale(1.04)}
    <div class="ft"><p class="M">An arcloud original</p><h3 class="X">Warm <span class="S">Regards.</span></h3><p>Two colleagues want a drink. Their AI assistant has other plans.</p>
     <div class="fcd M"><b id="c3-d">--</b>d <b id="c3-h">--</b>h <b id="c3-m">--</b>m <b id="c3-s">--</b>s</div></div>
   </a>
-  <div class="fc nx" aria-hidden="true"><div class="fi"><span class="M">Film 03 // in development</span></div><div class="ft"><p class="M">Next from the studio</p><h3 class="X">Coming <span class="S">next.</span></h3><p>&nbsp;</p><div class="fcd M">&nbsp;</div></div></div>
+  <a class="fc" id="oh" href="bts.html#work" aria-label="Open House, an arcloud original, premieres 9 February 2027">
+   <div class="fi"><img src="films/open-house.jpg" alt="Poster for Open House: black and white halftone print of an estate agent in a three-piece suit spreading his arms under the dome of the Pantheon while a bored buyer in a long coat keeps his hands in his pockets" loading="lazy"><span class="bd M">Premiere 09.02.27</span></div>
+   <div class="ft"><p class="M">An arcloud original</p><h3 class="X">Open <span class="S">House.</span></h3><p>An estate agent, a buyer, and six doors to six centuries.</p>
+    <div class="fcd M"><b id="c4-d">--</b>d <b id="c4-h">--</b>h <b id="c4-m">--</b>m <b id="c4-s">--</b>s</div></div>
+  </a>
  </div>
 </div></section>
 
@@ -179,7 +183,11 @@ $("ph").innerHTML=ph.map(([h,p],i)=>`<div class="p"><span class="M">Phase 0${i+1
 
 /* Un altro limone countdown */
 {const rel=new Date("2027-01-13T21:41:00+02:00"),pad=n=>String(n).padStart(2,"0"),q=s=>document.getElementById(s);
- const tk=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;q("c2-d").textContent=pad(D);q("c2-h").textContent=pad(Math.floor(d/36e5));d%=36e5;q("c2-m").textContent=pad(Math.floor(d/6e4));q("c2-s").textContent=pad(Math.floor(d%6e4/1e3));if(rel<=Date.now()){const b=document.querySelector(".fc:not(#wr) .bd");if(b)b.textContent="Out now"}};
+ const tk=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;q("c2-d").textContent=pad(D);q("c2-h").textContent=pad(Math.floor(d/36e5));d%=36e5;q("c2-m").textContent=pad(Math.floor(d/6e4));q("c2-s").textContent=pad(Math.floor(d%6e4/1e3));if(rel<=Date.now()){const b=document.querySelector(".fc:not(#wr):not(#oh) .bd");if(b)b.textContent="Out now"}};
+ tk();setInterval(tk,1000);}
+/* Open House countdown */
+{const rel=new Date("2027-02-09T21:41:00+02:00"),pad=n=>String(n).padStart(2,"0"),q=s=>document.getElementById(s);
+ const tk=()=>{let d=Math.max(0,rel-Date.now());const D=Math.floor(d/864e5);d%=864e5;q("c4-d").textContent=pad(D);q("c4-h").textContent=pad(Math.floor(d/36e5));d%=36e5;q("c4-m").textContent=pad(Math.floor(d/6e4));q("c4-s").textContent=pad(Math.floor(d%6e4/1e3));if(rel<=Date.now()){const b=document.querySelector("#oh .bd");if(b)b.textContent="Out now"}};
  tk();setInterval(tk,1000);}
 /* Warm Regards countdown */
 {const rel=new Date("2027-01-26T21:41:00+02:00"),pad=n=>String(n).padStart(2,"0"),q=s=>document.getElementById(s);

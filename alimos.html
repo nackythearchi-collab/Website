@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>City Apartments, Thessaloniki — arcloud \</title>
-<meta name="description" content="City Apartments, Thessaloniki: interior visuals for a new residential building, by arcloud.">
+<title>City Apartments, Alimos — arcloud \</title>
+<meta name="description" content="City Apartments, Alimos: interior visuals for a new residential building, by arcloud.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400..500&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css?v=20261230a">
@@ -45,7 +45,7 @@
 <body>
 <canvas id="fx" aria-hidden="true"></canvas>
 <span class="br a"></span><span class="br b"></span><span class="br c"></span><span class="br d"></span>
-<div class="hud tl M">Sys.op // arcloud studio<br><span class="k">Lat:</span> <span id="lat">40.6401</span> / <span class="k">Lng:</span> <span id="lng">22.9444</span></div>
+<div class="hud tl M">Sys.op // arcloud studio<br><span class="k">Lat:</span> <span id="lat">37.9106</span> / <span class="k">Lng:</span> <span id="lng">23.7225</span></div>
 <div class="hud br2 M">Status: active<br><span class="k" id="clk">00:00:00</span></div>
 <div class="cur" id="cur"></div>
 <div class="toast M" id="toast" role="status"></div>
@@ -56,13 +56,13 @@
 </nav>
 
 <header class="ph1">
- <img src="work/thessaloniki/living.jpg" alt="Open-plan living and dining room with an oak table, linen chairs and sheer curtains in low sun">
+ <img src="work/alimos-apts/living.jpg" alt="Open-plan living and dining room with an oak table, linen chairs and sheer curtains in low sun">
  <div class="w">
   <a class="back M" href="./#work">← Client work</a>
-  <p class="M">Client work // Thessaloniki</p>
+  <p class="M">Client work // Alimos</p>
   <h1 class="X">City <span class="S">Apartments.</span></h1>
   <div class="facts M">
-   <div>Location<b>Thessaloniki, Greece</b></div>
+   <div>Location<b>Alimos, Athens</b></div>
    <div>Project<b>Residential building</b></div>
    <div>Rooms<b>Living, kitchen, bedroom, terrace</b></div>
    <div>arcloud<b>Interior visuals</b></div>
@@ -73,7 +73,7 @@
 <section><div class="w">
  <p class="M">[ 01 // The.brief ]</p>
  <h2 class="X">Light, oak <span class="S">and linen.</span></h2>
- <p class="lead">Interior visuals for a new residential building in Thessaloniki. Calm, bright apartments with oak floors, linen and low afternoon sun, made to let buyers picture an ordinary day there.</p>
+ <p class="lead">Interior visuals for a new residential building in Alimos, on the Athens Riviera. Calm, bright apartments with oak floors, linen and low afternoon sun, made to let buyers picture an ordinary day there.</p>
 </div></section>
 
 
@@ -98,9 +98,9 @@
 <script src="site.js?v=20261230a"></script>
 <script>{
 const R=[["living","Living & dining","Open-plan living and dining room with an oak table and sheer curtains in low sun",1],["kitchen","Kitchen","White handleless kitchen with an oak breakfast table and four chairs",0],["sofa","Living room","Close-up of a grey sofa with linen cushions and a marble side table in warm light",0],["bedroom","Bedroom","Bedroom opening onto a balcony with two woven chairs",0],["terrace","Terrace at dusk","Terrace at dusk with woven chairs, looking into the lit bedroom through sliding glass",0]];
-$("gal").innerHTML=R.map(([k,c,a,w])=>`<button type="button"${w?' class="wd"':''} data-k="${k}" aria-label="Open render: ${c}"><img src="work/thessaloniki/${k}-sm.jpg" alt="${a}" loading="lazy"><span class="cap M">${c}</span></button>`).join("");
+$("gal").innerHTML=R.map(([k,c,a,w])=>`<button type="button"${w?' class="wd"':''} data-k="${k}" aria-label="Open render: ${c}"><img src="work/alimos-apts/${k}-sm.jpg" alt="${a}" loading="lazy"><span class="cap M">${c}</span></button>`).join("");
 const lb=$("lb"),li=$("lbi");
-document.querySelectorAll("#gal button").forEach(b=>b.addEventListener("click",()=>{li.src=`work/thessaloniki/${b.dataset.k}.jpg`;li.alt=b.querySelector("img").alt;lb.hidden=false;$("lbx").focus()}));
+document.querySelectorAll("#gal button").forEach(b=>b.addEventListener("click",()=>{li.src=`work/alimos-apts/${b.dataset.k}.jpg`;li.alt=b.querySelector("img").alt;lb.hidden=false;$("lbx").focus()}));
 const close=()=>{lb.hidden=true;li.removeAttribute("src")};
 $("lbx").onclick=close;lb.addEventListener("click",e=>{if(e.target===lb)close()});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&!lb.hidden)close()});

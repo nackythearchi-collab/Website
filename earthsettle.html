@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Earthsettle Villas, Santorini — arcloud \</title>
+<meta name="description" content="Earthsettle Villas, Santorini: earth-sheltered villas dug into the hillside. Visuals and an interactive 3D site by arcloud.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400..500&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=20261230a">
+<style>
+.logo b{font-weight:300;color:var(--ac);margin-left:.18em}
+.ph1{position:relative;min-height:88vh;display:flex;align-items:flex-end;padding-bottom:clamp(40px,6vw,80px)}
+.ph1 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.7)}
+.ph1::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,8,.55),transparent 35%,transparent 55%,var(--bg) 98%),linear-gradient(90deg,rgba(8,8,8,.7),transparent 60%)}
+.ph1 .w{position:relative;z-index:2;width:100%}
+.ph1 h1{font-size:clamp(30px,8vw,128px);line-height:.92;margin-top:14px}
+.ph1 h1 .S{color:var(--acc2)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:clamp(28px,4vw,48px)}
+.facts div{background:rgba(8,8,8,.82);padding:18px 18px 20px}
+.facts b{display:block;font:600 clamp(15px,1.4vw,19px)/1.3 Geist,sans-serif;color:var(--ink);margin-top:6px;text-transform:none;letter-spacing:0}
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.peek{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center;margin-top:clamp(28px,4vw,48px)}
+.peek .vf{position:relative;border:1px solid var(--line);background:#000;aspect-ratio:1220/864;overflow:hidden}
+.peek video{width:100%;height:100%;object-fit:cover;display:block}
+.peek .vf .bd{position:absolute;top:12px;left:12px;padding:6px 9px;background:rgba(8,8,8,.78);border:1px solid rgba(196,168,130,.6);color:var(--acc2)}
+.peek h2{font-size:clamp(28px,3.4vw,54px)}
+.peek p:not(.M){color:var(--mid);font-size:17px;line-height:1.6;margin-top:14px}
+@media(max-width:900px){.peek{grid-template-columns:minmax(0,1fr)}}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.4vw,18px);margin-top:clamp(28px,4vw,48px)}
+.gal button{position:relative;padding:0;border:0;background:#111;cursor:zoom-in;aspect-ratio:16/9;overflow:hidden}
+.gal button.wd{grid-column:1/-1;aspect-ratio:21/9}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.gal button:hover img{transform:scale(1.03)}
+.gal .cap{position:absolute;left:12px;bottom:12px;padding:5px 9px;background:rgba(8,8,8,.75);color:var(--ink)}
+@media(max-width:640px){.gal{grid-template-columns:minmax(0,1fr)}.gal button.wd{aspect-ratio:16/9}}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(5,5,5,.95);display:flex;align-items:center;justify-content:center;padding:max(4vw,16px)}
+.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:86vh;object-fit:contain}
+.lb .x{position:absolute;top:calc(18px + env(safe-area-inset-top,0px));right:max(3vw,16px)}
+.back{display:inline-block;margin-bottom:18px;color:var(--mid)}
+.back:hover{color:var(--ac)}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<span class="br a"></span><span class="br b"></span><span class="br c"></span><span class="br d"></span>
+<div class="hud tl M">Sys.op // arcloud studio<br><span class="k">Lat:</span> <span id="lat">36.4618</span> / <span class="k">Lng:</span> <span id="lng">25.3753</span></div>
+<div class="hud br2 M">Status: active<br><span class="k" id="clk">00:00:00</span></div>
+<div class="cur" id="cur"></div>
+<div class="toast M" id="toast" role="status"></div>
+
+<nav>
+ <a class="logo X" href="./" style="gap:0">arcloud<b>\</b></a>
+ <ul class="M"><li><a href="./#films">Films</a></li><li><a href="./#work">Client work</a></li><li><a href="./#process">How we think</a></li><li><a href="#contact">Contact</a></li><li><a class="menu" href="#contact">Menu <i></i></a></li></ul>
+</nav>
+
+<header class="ph1">
+ <img src="work/earthsettle/aerial.jpg" alt="Aerial view of seven earth-sheltered villas stepping down a green Cycladic hillside, each with a private pool, the Aegean behind">
+ <div class="w">
+  <a class="back M" href="./#work">← Client work</a>
+  <p class="M">Client work // Santorini</p>
+  <h1 class="X">Earthsettle <span class="S">Villas.</span></h1>
+  <div class="facts M">
+   <div>Location<b>Santorini, Greece</b></div>
+   <div>Project<b>Earth-sheltered villas</b></div>
+   <div>Units<b>Single &amp; double villas</b></div>
+   <div>arcloud<b>Visuals + interactive 3D site</b></div>
+  </div>
+ </div>
+</header>
+
+<section><div class="w">
+ <p class="M">[ 01 // The.brief ]</p>
+ <h2 class="X">Houses you <span class="S">barely see.</span></h2>
+ <p class="lead">The villas are dug into the hill instead of standing on it. The challenge was to make buyers feel a place that is mostly hidden: the view from inside, the light under the reed pergolas, the pool at the edge of the slope.</p>
+</div></section>
+
+<section><div class="w">
+ <p class="M">[ 02 // Sneak.peek ]</p>
+ <div class="peek">
+  <div class="vf"><video id="pv" src="work/earthsettle/site-preview.mp4" poster="work/earthsettle/aerial-sm.jpg" muted loop playsinline preload="metadata" aria-label="Screen recording of the interactive Earthsettle Villas site: choosing a villa on the aerial view, then walking through its rooms"></video><span class="bd M">In development</span></div>
+  <div>
+   <h2 class="X">An interactive <span class="S">3D site.</span></h2>
+   <p>Buyers tap a villa on the aerial view, see what is still available, then step inside: terrace, view, kitchen, living room, bedroom, bathroom. Sold villas stay visible but can't be selected.</p>
+  </div>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <p class="M">[ 03 // Visuals ]</p>
+ <h2 class="X">Inside the <span class="S">hill.</span></h2>
+ <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="fin" id="contact"><div class="w">
+ <p class="M">Start a project // reply within a day</p>
+ <h2 class="X">Have a place to show? <span class="S">Let's film it.</span></h2>
+ <div class="cta"><a class="btn f" href="mailto:arcloud.studio@gmail.com">Make an enquiry →</a><a class="btn" href="https://wa.me/306937465204">WhatsApp →</a></div>
+ <p class="M" style="margin-top:34px">arcloud.studio@gmail.com · +30 693 746 5204 · <a href="https://www.instagram.com/ar.c.loud">Instagram</a></p>
+</div></section>
+
+<footer><div class="w M"><span>© MMXXVI arcloud<span style="color:var(--ac)"> \</span> studio · Athens · Worldwide</span><span><a href="./">Home</a> · <a href="bts.html">Behind the scenes</a></span></div></footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Render"><button type="button" class="btn x" id="lbx">Close ✕</button><img id="lbi" alt=""></div>
+
+<script src="site.js?v=20261230a"></script>
+<script>{
+const R=[["inside-out","Inside out","Looking out from the living room to the terrace, pool and sea",1],["outdoor","Terrace","Pool terrace with built-in seating and lit arches under a reed pergola",0],["living","Living room","Warm living room with a stone coffee table and linen sofa",0],["kitchen","Kitchen","Kitchen and dining table opening onto the terrace through glass",0],["bedroom","Bedroom","Bedroom with a backlit rough stone wall and two pendant lights",0],["bathroom","Bathroom","Bathroom with a walk-in shower, stone wall and rattan mirror",1]];
+$("gal").innerHTML=R.map(([k,c,a,w])=>`<button type="button"${w?' class="wd"':''} data-k="${k}" aria-label="Open render: ${c}"><img src="work/earthsettle/${k}-sm.jpg" alt="${a}" loading="lazy"><span class="cap M">${c}</span></button>`).join("");
+const lb=$("lb"),li=$("lbi");
+document.querySelectorAll("#gal button").forEach(b=>b.addEventListener("click",()=>{li.src=`work/earthsettle/${b.dataset.k}.jpg`;li.alt=b.querySelector("img").alt;lb.hidden=false;$("lbx").focus()}));
+const close=()=>{lb.hidden=true;li.removeAttribute("src")};
+$("lbx").onclick=close;lb.addEventListener("click",e=>{if(e.target===lb)close()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!lb.hidden)close()});
+const v=$("pv");
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?v.play().catch(()=>{}):v.pause()),{threshold:.35}).observe(v)}else{v.controls=true}
+}</script>
+</body>
+</html>

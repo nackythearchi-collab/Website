@@ -7,7 +7,7 @@
 <meta name="description" content="arcloud is an Athens film studio making original short films and films for hotels, places and brands. Behind the scenes, niko_builds shows how every film is made.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400..500&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=20261227h">
+<link rel="stylesheet" href="site.css?v=20261230a">
 <style>
 .logo b{font-weight:300;color:var(--ac);margin-left:.18em}
 .hero .bgv img,.hero .bgv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -44,7 +44,9 @@ a.fc:hover .fi img:not([aria-hidden]){transform:scale(1.04)}
 @media(max-width:760px){.wk{grid-template-columns:minmax(0,1fr)}}
 .lb{position:fixed;inset:0;z-index:80;background:rgba(5,5,5,.95);display:flex;align-items:center;justify-content:center;padding:max(4vw,16px)}
 .lb[hidden]{display:none}
-.lb video{max-height:84vh;width:auto;max-width:100%}
+.lb iframe{width:100%;height:100%;border:0}
+button.fc{padding:0;font:inherit;text-align:left;cursor:pointer;width:100%}
+button.fc:hover{border-color:var(--ac)}button.fc:hover .fi img{transform:scale(1.04)}
 .lb .x{position:absolute;top:calc(18px + env(safe-area-inset-top,0px));right:max(3vw,16px)}
 .res .rc .go b{color:var(--ac)}
 </style>
@@ -59,19 +61,19 @@ a.fc:hover .fi img:not([aria-hidden]){transform:scale(1.04)}
 
 <nav>
  <a class="logo X" href="#top" style="gap:0">arcloud<b>\</b></a>
- <ul class="M"><li><a href="#films">Films</a></li><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#contact">Contact</a></li><li><a class="bts" href="bts.html">Behind the scenes →</a></li><li><a class="menu" href="#contact">Menu <i></i></a></li></ul>
+ <ul class="M"><li><a href="#films">Films</a></li><li><a href="#work">Client work</a></li><li><a href="#process">How we think</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li><li><a class="bts" href="bts.html">Behind the scenes →</a></li><li><a class="menu" href="#contact">Menu <i></i></a></li></ul>
 </nav>
 
 <header class="hero" id="top">
  <div class="bgv"><img src="work/hero-pietra.jpg" alt="" aria-hidden="true"><video id="hv" muted loop playsinline preload="none" aria-hidden="true"></video></div>
  <div class="w">
-  <p class="M">Film studio // Athens</p>
-  <h1 class="X">A film studio for <span class="S">places and stories.</span></h1>
+  <p class="M">Film studio for brands // Athens</p>
+  <h1 class="X">Films with <span class="S" style="white-space:nowrap">a point.</span></h1>
   <div class="hrow">
-   <p>arcloud makes <b>short films</b>: our own original stories, and films for hotels, homes and brands. Written, designed and shot with AI, cut like cinema.</p>
+   <p>arcloud is a film studio for brands and places. We start with what your brand needs to say, then write, design and shoot <b>the film that says it</b>. From the first idea to the final frame, every film has a job.</p>
    <div class="cta"><a class="btn f" href="#contact">Start a project →</a><a class="btn" href="#films">Watch the films →</a></div>
   </div>
-  <div class="scrollcue M"><span>Pietra Hotel // Kimolos</span><span>Scroll to commence</span></div>
+  <div class="scrollcue M"><span>arcloud \ studio</span><span>Scroll to commence</span></div>
  </div>
 </header>
 
@@ -108,24 +110,36 @@ a.fc:hover .fi img:not([aria-hidden]){transform:scale(1.04)}
 
 <section id="work"><div class="w">
  <div class="head">
-  <div><p class="M">[ 02 // Commissioned ]</p><h2 class="X">Films for <span class="S">places.</span></h2></div>
-  <p class="M" style="max-width:30em;text-align:right">Made for hotels, homes and developers // hover to play, click to watch</p>
+  <div><p class="M">[ 02 // Client.work ]</p><h2 class="X">For brands &amp; <span class="S">places.</span></h2></div>
+  <p class="M" style="max-width:30em;text-align:right">Films, visuals and sites made for clients // click to watch or open the project</p>
  </div>
- <div class="wk" id="pj"></div>
- <div class="endl M" style="margin-top:28px"><span>04 films // 2024 — 2025</span><a href="https://arcloud.framer.website/portfolio" target="_blank" rel="noopener">Full portfolio →</a></div>
+ <div class="fg">
+  <button type="button" class="fc cw" data-yt="o4yuNcZ9ea0" aria-label="Watch the Palaio Faliro residential film">
+   <div class="fi"><img src="https://i.ytimg.com/vi/o4yuNcZ9ea0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/o4yuNcZ9ea0/hqdefault.jpg'" alt="Still from the Palaio Faliro residential film" loading="lazy"><span class="bd M">Film</span></div>
+   <div class="ft"><p class="M">Client work // Athens</p><h3 class="X">Palaio <span class="S">Faliro.</span></h3><p>A residential film for a new building by the Athens coast.</p>
+    <div class="fcd M"><b>▶ Watch film</b></div></div>
+  </button>
+  <a class="fc" href="earthsettle.html" aria-label="Open the Earthsettle Villas project, Santorini">
+   <div class="fi"><img src="work/earthsettle/aerial-sm.jpg" alt="Aerial view of earth-sheltered villas stepping down a Santorini hillside, each with a private pool" loading="lazy" style="object-position:35% 50%"><span class="bd M">Visuals + 3D site</span></div>
+   <div class="ft"><p class="M">Client work // Santorini</p><h3 class="X">Earthsettle <span class="S">Villas.</span></h3><p>Villas dug into the hill: renders and an interactive 3D site.</p>
+    <div class="fcd M"><b>View project →</b></div></div>
+  </a>
+ </div>
+</div></section>
+
+
+
+<section id="process"><div class="w">
+ <p class="M">[ 03 // How.we.think ]</p>
+ <h2 class="X">Strategy first. <span class="S">Then cinema.</span></h2>
+ <p class="lead">Every film starts with a question: what should people feel, and what should they do after watching? <b>The answer shapes everything else.</b> Most projects go from brief to delivery in under two weeks.</p>
+ <div class="ph" id="ph"></div>
 </div></section>
 
 <section id="services"><div class="w">
- <p class="M">[ 03 // What.we.make ]</p>
- <h2 class="X">Every film, <span class="S">start to finish.</span></h2>
+ <p class="M">[ 04 // What.we.make ]</p>
+ <h2 class="X">What we <span class="S">make.</span></h2>
  <div class="idx" id="idx"></div>
-</div></section>
-
-<section id="process"><div class="w">
- <p class="M">[ 04 // The.protocol ]</p>
- <h2 class="X">From brief <span class="S">to final cut.</span></h2>
- <p class="lead">Most projects go from brief to delivery in <b>under two weeks</b>. No bloated agency, no back-and-forth chains: a direct line between your project and the film.</p>
- <div class="ph" id="ph"></div>
 </div></section>
 
 <section id="bts"><div class="w">
@@ -149,9 +163,9 @@ a.fc:hover .fi img:not([aria-hidden]){transform:scale(1.04)}
 
 <footer><div class="w M"><span>© MMXXVI arcloud<span style="color:var(--ac)"> \</span> studio · Athens · Worldwide</span><span><a href="bts.html">Behind the scenes // niko_builds</a> · <a href="https://nackythearchi-collab.github.io/Library/">Library</a> · <a href="blueprints.html">Blueprints</a></span></div></footer>
 
-<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Project film"><button type="button" class="btn x" id="lbx">Close ✕</button><video id="lbv" controls playsinline></video></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Project film"><button type="button" class="btn x" id="lbx">Close ✕</button><div id="lbf" style="width:min(1200px,100%);aspect-ratio:16/9"></div></div>
 
-<script src="site.js?v=20261227f"></script>
+<script src="site.js?v=20261230a"></script>
 <script>{
 const dup=a=>[...a,...a];
 $("tools").innerHTML=dup(["Original films","Brand films","Hotel films","Place films","Campaign films","Concept & pre-viz","Aerials"]).map(t=>`<span>${t}</span><em>\\</em>`).join("");
@@ -160,24 +174,15 @@ $("band").innerHTML=dup(["Architecture","<span class='S'>to</span> Film","Scale"
 const still=matchMedia("(prefers-reduced-motion:reduce)").matches||navigator.connection?.saveData;
 if(!still){const v=$("hv");v.src="work/pietra.mp4";v.addEventListener("canplay",()=>{v.play().then(()=>v.classList.add("on")).catch(()=>{})},{once:true})}
 
-const P=[["alimos","Alimos","Athens Riviera // residences","2024"],["meganissi","Villa Amara","Meganissi // private villa","2024"],["colombia","Villa Escape","Niquí, Colombia // jungle residence","2024"],["pietra","Pietra Hotel","Kimolos // boutique concept","2025"]];
-$("pj").innerHTML=P.map(([k,n,d,y],i)=>`<button type="button" class="pj it" data-k="${k}"><div class="fr dk"><img src="work/${k}.jpg" alt="${esc(n)}" loading="lazy"><video muted loop playsinline preload="none"></video><span class="n M">0${i+1}</span><span class="play M">▶ Watch film</span></div><div class="cap"><h3 class="X">${esc(n)}</h3><span class="M">${y}<br>${esc(d)}</span></div></button>`).join("");
-document.querySelectorAll(".pj").forEach(b=>{
- const v=b.querySelector("video");
- if(matchMedia("(hover:hover)").matches&&!still){
-  b.addEventListener("pointerenter",()=>{if(!v.src)v.src=`work/${b.dataset.k}.mp4`;v.play().then(()=>b.classList.add("on")).catch(()=>{})});
-  b.addEventListener("pointerleave",()=>{v.pause();b.classList.remove("on")});
- }
- b.addEventListener("click",()=>{const lv=$("lbv");lv.src=`work/${b.dataset.k}.mp4`;$("lb").hidden=false;lv.play().catch(()=>{});$("lbx").focus()});
-});
-const close=()=>{const lv=$("lbv");lv.pause();lv.removeAttribute("src");lv.load();$("lb").hidden=true};
+document.querySelectorAll(".cw").forEach(b=>b.addEventListener("click",()=>{$("lbf").innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0" title="Client film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;$("lb").hidden=false;$("lbx").focus()}));
+const close=()=>{$("lbf").innerHTML="";$("lb").hidden=true};
 $("lbx").onclick=close;$("lb").addEventListener("click",e=>{if(e.target.id==="lb")close()});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("lb").hidden)close()});
 
-const caps=[["Original films","Short films we write, design and direct ourselves, from first idea to final cut."],["Brand films","Short films for brands and products: a story, not an advert."],["Hotel & place films","Hotels, homes and destinations, filmed as a story people want to step into."],["Concept & pre-viz","Places and worlds that exist only as drawings, made watchable before they are built."],["Campaign films","A hero film with cutdowns, reels and stills for a launch."],["Aerials","Drone films of real places, in Greece."]];
+const caps=[["Brand films","A short film built around one idea your brand needs people to remember."],["Launch films","For a product, a place or a project going public: the film that opens the campaign."],["Campaign systems","A hero film plus cutdowns, reels and stills, planned together for every channel."],["Film-first social","A monthly stream of short films and visuals, so the story keeps going after launch."],["Places & pre-viz","Hotels, homes and projects that exist only as drawings, made watchable, plus interactive 3D sites."],["Aerials","Drone films of real places, in Greece."]];
 $("idx").innerHTML=caps.map(([h,p],i)=>`<div class="row"><span class="M">${String(i+1).padStart(2,"0")}</span><h3 class="X">${h}</h3><p>${p}</p></div>`).join("");
 
-const ph=[["Brief","The idea, references and mood. One 30-minute call."],["Script & look","Story, palette and camera language, shown before anything is made."],["Production","Sets, characters and shots built in an AI pipeline, then directed like a shoot."],["Final cut","Edit, grade, sound and music. Masters for web, social and screen."]];
+const ph=[["Strategy","What the brand needs, who it is for, and what people should feel and do after watching."],["Creative direction","The idea, the characters, the look and the camera language, shown before anything is made."],["Production","Sets, shots, edit, grade, sound and music, directed like a real shoot."],["Delivery","A hero film plus cutdowns for every channel, ready to launch."]];
 $("ph").style.gridTemplateColumns="repeat(auto-fit,minmax(220px,1fr))";
 $("ph").innerHTML=ph.map(([h,p],i)=>`<div class="p"><span class="M">Phase 0${i+1}</span><span class="no M">0${i+1}/04</span><h3 class="X">${h}</h3><p>${p}</p></div>`).join("");
 
